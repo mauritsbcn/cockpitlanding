@@ -129,7 +129,7 @@ export default function DashboardPage() {
                     contentStyle={{ backgroundColor: "#fff", border: "1px solid #E5EAF0", borderRadius: 8, color: "#0B2545" }}
                     formatter={(value) => [formatCurrency(Number(value)), "Omzet"]}
                     labelFormatter={(d) =>
-                      new Date(d).toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long" })
+                      new Date(String(d)).toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long" })
                     }
                   />
                   <Bar dataKey="revenue" fill={CHART_COLORS.primary} radius={[4, 4, 0, 0]} />

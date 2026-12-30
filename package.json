@@ -9,11 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "lucide-react": "^0.400.0",
-    "next": "^15.5.31",
+    "lucide-react": "^1.95.0",
+    "next": "^16.4.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "recharts": "^2.12.0"
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.0.0",
